@@ -14,7 +14,8 @@ extra files and duplicate instruction files are rejected. The current limits are
 
 1. SKILL.md starts with YAML frontmatter delimited by lines of three hyphens.
    Use only name, description and license. Supply meaningful instructions of at
-   least 80 characters after the header, including scope and limitations.
+   least 80 characters excluding the header and MIT footer, including scope
+   and limitations.
 2. metadata.yaml contains exactly these fields. Use public author credits and
    GitHub logins of consenting maintainers. Original work uses null for upstream.
 
@@ -27,10 +28,28 @@ extra files and duplicate instruction files are rejected. The current limits are
    upstream: null
    ```
 
-3. LICENSE contains the full applicable license and notices (minimum 80 characters).
-   Use the same license identifier and name in both YAML records. A declaration
-   or length check alone cannot establish rights. Reviewers must verify the text,
-   ownership, permission to distribute and any third-party material.
+3. Use identical names and license identifiers in both YAML records. Supply
+   the full license in LICENSE. Only the following two profiles are accepted
+   during setup. Other licenses require a separate policy review.
+
+   - **MIT**. Use the [standard terms](https://opensource.org/license/mit)
+     with straight double quotes. An optional line `MIT License` may precede
+     a single notice such as `Copyright (c) 2025 Example Authors`. Replace the
+     example with the actual four-digit year (1900 through the current UTC
+     year) and holder. The (c) marker may be omitted or replaced by ©.
+     After the instructions, copy the full LICENSE onto new lines at the end
+     of SKILL.md, including the same title, if present, and notice. This lets
+     single-file clients retain the terms. Do not wrap the footer in markup.
+   - **Apache-2.0**. Use the complete [standard text](https://www.apache.org/licenses/LICENSE-2.0.txt)
+     including the appendix, as in the existing compatibility fixture. Passing
+     this check does not authorize single-file distribution. Review license
+     delivery and any additional notices separately before distribution.
+
+   The checker compares full standard texts offline after normalizing spacing
+   and line wrapping. Missing clauses, edited terms or extra conditions in the
+   standard text fail. Formatting changes still affect the original file hashes.
+   Reviewers must verify actual ownership, permission to distribute and any
+   third-party material. A well-formed name does not establish identity.
 
 ## Local checks
 
