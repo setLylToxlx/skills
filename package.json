@@ -1,0 +1,12 @@
+{
+  "name": "skill-contribution-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "yaml": "2.9.1"
+  }
+}
