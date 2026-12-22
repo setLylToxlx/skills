@@ -1,0 +1,6 @@
+schema: skill-contribution/v1
+name: mit-footer-check
+authors: ["Synthetic Fixture Authors"]
+maintainers: [setLylToxlx]
+license: MIT
+upstream: null
