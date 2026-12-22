@@ -1,0 +1,6 @@
+schema: skill-contribution/v1
+name: compare-lines
+authors: ["Automated contribution gate fixture"]
+maintainers: [setLylToxlx]
+license: Apache-2.0
+upstream: null
