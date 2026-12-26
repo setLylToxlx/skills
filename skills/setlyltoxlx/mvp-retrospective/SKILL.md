@@ -22,7 +22,7 @@ license: MIT
 
 ## 个人创业流程交接
 
-下一轮根据原因选择 xiaolin-market-company-analysis 重新选品、mvp-validation 重订试验、mvp-development 修复交付或 mvp-growth 改进招募。停止时保存原因与重启条件。
+下一轮根据原因选择 market-selection 重新选品、mvp-validation 重订试验、mvp-development 修复交付或 mvp-growth 改进招募。停止时保存原因与重启条件。
 
 MIT License
 
