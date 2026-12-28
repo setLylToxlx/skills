@@ -92,7 +92,7 @@ license: MIT
 
 ## 个人创业流程交接
 
-把候选人群、任务、现有替代、切换理由、费用和最强反例交给 mao-selected-works-product-review。没有值得继续的候选时说明缺哪条证据，允许全部暂缓。
+将一个具体任务、来源与日期、原做法和代价、免费替代、切换理由、可接触对象及最强反例交给 mao-selected-works-product-review。全部暂缓可直接结束，留下重启条件。
 
 MIT License
 
